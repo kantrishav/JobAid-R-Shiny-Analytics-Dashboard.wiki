@@ -1,4 +1,4 @@
-### JobAid: A R-Shiny Analytics Dashboard For Job Seekers & Students
+ # JobAid: A R-Shiny Analytics Dashboard For Job Seekers & Students
 Introducing the H1B Sponsorship Analytics Dashboard on R Shiny – your ultimate tool for navigating the competitive landscape of job opportunities in the United States! Tailored for job seekers and students alike, this comprehensive platform empowers you with crucial insights into H1B sponsorship data, helping you make informed decisions about your career path.
 
 <img width="940" alt="2" src="https://github.com/kantrishav/JobAid-R-Shiny-Analytics-Dashboard/assets/28995985/f82fff0d-0958-4547-bf34-0309a223c165">
@@ -29,9 +29,9 @@ Stay ahead of the curve with real-time updates on H1B sponsorship trends. Our da
 
 ### Who Can Benefits:
 
-##Job Seekers: 
+# Job Seekers: 
 Identify and target companies with a history of H1B sponsorship, maximizing your chances of securing a position that aligns with your skills and aspirations.
 
-##Students: 
+# Students: 
 Leverage insights from the dashboard to plan your career trajectory and focus on industries with promising H1B sponsorship opportunities upon graduation.
 
